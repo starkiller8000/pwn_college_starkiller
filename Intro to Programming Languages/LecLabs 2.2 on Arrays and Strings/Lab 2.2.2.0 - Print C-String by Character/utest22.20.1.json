@@ -1,0 +1,9 @@
+{
+    "args": ["string1"],
+    "input": [""],
+    "output": ["arg 1: string1"],
+    "nameOfModelGoodTest": "Test for <testfilename> to Pass by printing out the supplied arguments",
+    "descriptionOfModelGoodTest": "A properly working test case should pass when executing modelGood. ",
+    "nameOfModelBadTest": "Test for ./modelBad22.20.1.bin to fail because it will not print the arguments values, it will print X instead ",
+    "descriptionOfModelBadTest": "A properly working test case should fail when executing a modelBad designed to fail the test case. So, passing the test means that the result above should not be found."
+}

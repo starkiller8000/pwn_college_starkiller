@@ -1,0 +1,9 @@
+{
+    "args": ["something"],
+    "input": [""],
+    "output": ["something","level1 88","level2 99","level3 100","level4 100","----------------","Sum: 387"],
+    "nameOfModelGoodTest": "Test for <testfilename> to Pass with the scores being printed out properly",
+    "descriptionOfModelGoodTest": "A properly working test case should pass when executing modelGood. ",
+    "nameOfModelBadTest": "Test for ./modelBad22.21.1.bin to fail because it will not print the grades correctly ",
+    "descriptionOfModelBadTest": "A properly working test case should fail when executing a modelBad because this version of the modelBad is designed to fail this test case. So, passing the test means that given the inputs the expected output will not match the actual output."
+}
