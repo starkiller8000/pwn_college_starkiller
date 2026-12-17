@@ -1,0 +1,15 @@
+Standard Input Buffer
+
+(+) The Input Buffer is a hidden array used to hold input until requested
+(+) All input functions that access standard input read from the input buffer
+ - C: scanf, getchar, fgets, getline
+ - C++: cin, cin.get, cin.getline, cin.ignore
+
+
+(+) Fixing fgets by clearing buffer:
+
+int ivar, charValue;
+char str[4];
+scanf("%d", &ivar);
+while ((charValue = getchar()) != '\n' && charValue != EOF) { }
+fgets(str, 3, stdin);

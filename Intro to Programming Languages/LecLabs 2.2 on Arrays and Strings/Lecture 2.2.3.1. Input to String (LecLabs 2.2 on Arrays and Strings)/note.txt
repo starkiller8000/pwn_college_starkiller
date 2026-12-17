@@ -1,1 +1,7 @@
 when use scanf, c-string does not need & like int
+
+Use of sscanf
+
+int iVar1, iVar2, iVar3
+char str[] = "5 10 15\n";
+sscanf(str, "%d %d %d", &iVar1, &iVar2, &iVar3);

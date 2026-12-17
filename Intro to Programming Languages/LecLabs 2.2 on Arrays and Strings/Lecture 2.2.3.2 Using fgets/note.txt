@@ -1,0 +1,27 @@
+fgets()
+
+(#) Eg:
+char str[100];
+fgets(str, sizeof(str), stdin);
+
+Reads from a file (stdin in this case) until 
+(+) receiving:
+- a newline
+- end of file
+(+) OR reaching 
+- the specified size
+
+# fgets stores the input into the first pamarter (str)
+# fgets includes the newline in the input
+
+(#) If we want to remove the newline, use:
+
+str[strlen(str) -1] = '\0';
+
+(#) Full code (check if there is no new line):
+
+char str[5];
+fgets(str, 5, stdin);
+if (str[strlen(str) -1] == '\n') {
+    str[strlen(str) -1] = '\0';
+}

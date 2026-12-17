@@ -1,0 +1,25 @@
+(#) Opening a File
+
+"w" - for write
+"r" - for read
+FILE *myFile = fopen("filename", "r")
+
+(#) Write file using fprintf() 
+fprintf(FILE * f, format_string, variables ...)
+- Could use stdout to do just like printf
+- Use the file we opened to write to file
+- The fopen must open in write mode using "w"
+
+Example:
+FILE *myFile = fopen("filename", "w");
+char outStr[] = "write me out to the file";
+fprintf(myFile, "%s", outStr);
+fclose(myFile);
+
+(#) Write file using fgets
+
+Example:
+FILE *myFile = fopen("filename", "r");
+char buffer[100];
+fgets(str, 100, myFile);
+fclose(myFile);
