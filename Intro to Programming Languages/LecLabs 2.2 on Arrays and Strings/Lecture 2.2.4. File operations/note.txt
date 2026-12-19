@@ -16,10 +16,25 @@ char outStr[] = "write me out to the file";
 fprintf(myFile, "%s", outStr);
 fclose(myFile);
 
-(#) Write file using fgets
+(#) Read file using fgets
 
 Example:
 FILE *myFile = fopen("filename", "r");
 char buffer[100];
 fgets(str, 100, myFile);
 fclose(myFile);
+
+(!!!) A file must always be closed once opened
+
+(#) Rewind
+- When we rewind a file it resets the file pointer to start of file
+- The code will read from the beginning of the file
+
+Example:
+FILE *file = fopen("example.txt", "r");
+fgets(buffer, sizeof(buffer), file);
+printf("File content: %s\n", buffer);
+rewind(file);
+fgets(buffer, sizeof(buffer), file);
+printf("File content: %s\n", buffer);
+fclose(file);
