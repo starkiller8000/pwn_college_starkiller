@@ -1,0 +1,5 @@
+(#) strcpy
+Copies a string from source to destination including the null terminator
+(#) strncpy
+The strncpy overwrites up to n characters from src to dest.
+However, strncpy does not automatically add '\0' if n is less than the length of both src and dest.
