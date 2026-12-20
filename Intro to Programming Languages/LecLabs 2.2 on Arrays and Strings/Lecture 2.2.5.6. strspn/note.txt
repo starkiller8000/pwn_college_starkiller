@@ -1,0 +1,7 @@
+strspn starts from first char and looks for chars in accept until no match found, returns number chars that matched
+char accept[] = "chlst";
+char str[] = "school";
+int n = strspn (str1, accept);
+printf("accept count=%s\n", n);
+
+# Nó tìm từ đầu của school, đến o thì bản thân o ko match bất kì char nào trong accept nên dừng, kết quả là 3 ("sch")
