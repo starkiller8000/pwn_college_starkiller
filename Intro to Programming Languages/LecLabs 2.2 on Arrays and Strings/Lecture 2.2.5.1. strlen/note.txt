@@ -1,0 +1,6 @@
+#include<string.h>
+strlen(str): Returns the length of the string, not counting the null terminator.
+strcmp(str1, str2): Compares two strings. Returns 0 if they're equal, a negative value if str1 is less than str2, 
+and a positive value otherwise.
+strcat(dest, src): Appends the string src to the end of dest.
+strncat(dest, src, n): Appends at most n characters from the string src to the end of dest.
