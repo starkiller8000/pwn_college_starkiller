@@ -10,7 +10,9 @@
 void leet_print(char *inputString) {
     const char vowels[] = "aeiou";
     for (int i = 0; inputString[i] != '\0'; i++) {
-        if (isalpha((unsigned char)inputString[i]) && strchr(inputString[i], vowels)) {
+        inputString[i] = tolower(inputString[i]);
+        unsigned char ch = (unsigned char)inputString[i]; // tránh undefined behavior khi gặp ký tự có bit cao
+        if (isalpha(ch) && !strchr(vowels, tolower(ch))) {
             inputString[i] = toupper((unsigned char)inputString[i]);
         }
     }
@@ -32,7 +34,6 @@ int main(int argc, char *argv[]) {
     char buffer[100];
     while (fgets(buffer, sizeof(buffer), myFile) != NULL) {
         leet_print(buffer);
-        printf("\n");
     }
     return 0;
 }
