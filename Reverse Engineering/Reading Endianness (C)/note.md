@@ -112,3 +112,15 @@ int main(int argc, char **argv, char **envp)
 
 }
 ```
+![alt text](image.png)
+
+
+![alt text](image-1.png)
+
+
+```
+hacker@reverse-engineering~reading-endianness-c:~$ cat > test.cimg
+(onr
+^C
+hacker@reverse-engineering~reading-endianness-c:~$ /challenge/cimg test.cimg
+```
