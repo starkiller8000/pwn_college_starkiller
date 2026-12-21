@@ -1,0 +1,37 @@
+``` 0x47414D3C => GAM< (big) => <MAG (little) ```
+```
+#!/usr/bin/exec-suid -- /usr/bin/python3 -I
+
+import os
+import sys
+from collections import namedtuple
+
+Pixel = namedtuple("Pixel", ["ascii"])
+
+
+def main():
+    if len(sys.argv) >= 2:
+        path = sys.argv[1]
+        assert path.endswith(".cimg"), "ERROR: file has incorrect extension"
+        file = open(path, "rb")
+    else:
+        file = sys.stdin.buffer
+
+    header = file.read1(4)
+    assert len(header) == 4, "ERROR: Failed to read header!"
+
+    assert int.from_bytes(header[:4], "little") == 0x47414D3C, "ERROR: Invalid magic number!"
+
+    with open("/flag", "r") as f:
+        flag = f.read()
+        print(flag)
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except AssertionError as e:
+        print(e, file=sys.stderr)
+        sys.exit(-1)
+```
+=> Little endian
