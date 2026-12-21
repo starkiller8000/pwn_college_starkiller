@@ -35,5 +35,6 @@ int main(int argc, char *argv[]) {
     while (fgets(buffer, sizeof(buffer), myFile) != NULL) {
         leet_print(buffer);
     }
+    fclose(myFile);
     return 0;
 }
