@@ -46,9 +46,11 @@ int string_compare(char str1[], char str2[]) {
     int i = 0;
     while (str1[i] != '\0' && str2[i] != '\0') {
         if (str1[i] != str2[i]) {
-            return str1[i] - str2[i];
+            return (unsigned char) str1[i] - (unsigned char) str2[i];
         }
+        i++;
     }
+    return (unsigned char) str1[i] - (unsigned char) str2[i];
 }
 
 /**
@@ -71,5 +73,18 @@ int string_compare(char str1[], char str2[]) {
 */
 
 int main(int argc, char *argv[]) {
+    if (argc < 3) {
+        printf("Error wrong number of parameters, usage: %s arg1 arg2\n", argv[0]);
+        return 99;
+    }
+    printf("The received strings are arg1=\"%s\" and arg2=\"%s\"\n", argv[1], argv[2]);
+    char cstr1[100] = "";
+    char cstr2[100] = "";
+
+    string_num_copy(cstr1, argv[1], 100);
+    string_num_copy(cstr2, argv[2], 100);
+    printf("The copied strings are cstr1=\"%s\" and cstr2=\"%s\"\n", cstr1, cstr2);
+
+    printf("The comparison of cstr1=\"%s\" to cstr2=\"%s\" results in %d\n", cstr1, cstr2, string_compare(cstr1, cstr2));
     return 0;
 }
