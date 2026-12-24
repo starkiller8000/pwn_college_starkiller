@@ -1,0 +1,10 @@
+{
+    "args": ["./user_tests/inputfile.txt"],
+    "input": [],
+    "createFiles": [{"filepath": "inputfile.txt", "filedata": "party\ntest\neagle\nmoon\nwatch\n"}],    
+    "output": ["pArty tEst EAglE mOOn wAtch"],
+    "nameOfModelGoodTest": "Test for <testfilename> to pass after reading inputfile and capitalizing",
+    "descriptionOfModelGoodTest": "A properly working test case should pass when executing <testfilename>. ",
+    "nameOfModelBadTest": "Test for <testfilename> to fail after reading inputfile and capitalizing",
+    "descriptionOfModelBadTest": "<testfilename> will incorrectly calculate the length of the string."
+}

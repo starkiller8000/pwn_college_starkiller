@@ -100,7 +100,18 @@ int main(int argc, char *argv[]) {
         printf("Error opening file\n");
         return 1;
     }
-    return 0;
-    char cstr[1000] = "";
+    char output_cstr[1000] = "";
     char input_cstr[128] = "";
+    char vowel_cstr[11] = "aeiouAEIOU";
+
+    while (fgets(input_cstr, sizeof(input_cstr), myFile) != NULL) {
+        to_uppercase_if_in_string(input_cstr, vowel_cstr);
+        remove_newline(input_cstr);
+        concatenate_strings(output_cstr, input_cstr);
+        concatenate_strings(output_cstr, " ");
+    }
+    output_cstr[sizeof(output_cstr)-1] = '\0';
+    printf("%s\n", output_cstr);
+    fclose(myFile);
+    return 0;
 }
